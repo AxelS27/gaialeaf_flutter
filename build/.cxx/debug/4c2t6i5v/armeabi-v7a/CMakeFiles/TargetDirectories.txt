@@ -1,0 +1,2 @@
+D:/androidapps/gaialeaf_app/build/.cxx/debug/4c2t6i5v/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/androidapps/gaialeaf_app/build/.cxx/debug/4c2t6i5v/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+D:/androidapps/gaialeaf_app/build/.cxx/debug/4c2t6i5v/x86_64/CMakeFiles/edit_cache.dir
+D:/androidapps/gaialeaf_app/build/.cxx/debug/4c2t6i5v/x86_64/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+ D:\\androidapps\\gaialeaf_app\\.dart_tool\\flutter_build\\52c54d9f6dc5d3f11198e13ff94cca53\\native_assets.json: 
